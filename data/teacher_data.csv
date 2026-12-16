@@ -1,0 +1,6 @@
+Teacher_ID,Teacher_Name,Subject,Department,class,Working_Hours,Leaves,Lectures_Today,Attendence
+T001,Anita Sharma,Mathematics,Science,11-A,7,2,4,96
+T002,Rahul Patil,Physics,Science,12-B,6,3,3,92
+T003,Sneha Joshi,Computer,CA,TYBsc(CA),8,1,5,89
+T004,Amit Kulkarni,English,Arts,11-B,6,4,3,94
+T005,Priya Deshmukh,Chemistry,Science,12-A,7,2,4,58
